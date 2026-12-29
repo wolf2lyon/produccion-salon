@@ -53,6 +53,7 @@ svg circle { stroke: var(--card); stroke-width: 1.5; }
 
 /* Detalle al pasar el cursor, tocar o usar Tab */
 .hit { fill: transparent; }
+.month:hover .hit, .month:focus .hit { fill: var(--ink); fill-opacity: .05; }
 .month { outline: none; }
 .cross, .tip { opacity: 0; pointer-events: none; }
 .cross { stroke: var(--axis); }
